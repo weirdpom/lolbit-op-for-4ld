@@ -1,0 +1,37 @@
+{
+	"fld_parameters": {"upgrades": [1, 5, 7, 10, 12, 16, 37, 39, 46, 48, 55, 59, 62], "extra_money": 10000, "starting_tokens": 100, "minigame_token_multiplier": 5, "salvage_bonus_multiplier": 5, "shop_discount": 0.1, "power_rate": 0.25, "temperature_rate": 0.25, "aggro_multiplier": 0.25},
+
+	"player_height": 32,
+	"player_sneak_height": 16,
+	
+	"theme_intro": ["musIntro.ogg", 1],
+	"theme_game_over": ["sfxGameOver.ogg", 1],
+	"theme_victory": ["sfxVictory.ogg", 1],
+	"theme_victory_night5": ["sfxVictory5.ogg", 1],
+	"theme_victory_night6": ["sfxVictory6.ogg", 1],
+	
+	"music_player":
+	[
+		["Lolbit - Guard Introduction", "musIntro.ogg", 50, "Lolbit's Theme", "Lolbit Frickbear's", [33.0755, 69.6519]],
+		["Lolbit - Game Over", "sfxGameOver.ogg", 100, "Lolbit's Theme", "Lolbit Frickbear's"],
+		["Lolbit - 6 A.M.", "sfxVictory.ogg", 150, "Lolbit's Theme", "Lolbit Frickbear's"],
+		["Lolbit - 6 A.M. (Night 5)", "sfxVictory5.ogg", 200, "Lolbit's Theme", "Lolbit Frickbear's"],
+		["Lolbit - 6 A.M. (Night 6)", "sfxVictory6.ogg", 300, "Lolbit's Theme", "Lolbit Frickbear's"]
+	],
+
+	"maze_rules_poster": [["..wonder what happened o.O", "Lolbit"]],
+	"maze_newspaper_1": [["...interesting article.", "Lolbit"]],
+	"maze_newspaper_2": [["...wait they can do that? o.o", "Lolbit"]],
+	"maze_newspaper_3": [["LOL what a funny name! XD", "Lolbit"]],
+	
+	"upgrade_cadet_story": [["wait a minut... is just Jack and the Beanstalk. You're telling me Jack and the Beanstalk!!!1!!", "Lolbit"],
+		["YOU ASKED FOR A STORY. I AM TELLING YOU A STORY. I DO NOT SEE THE ISSUE.", "Upgrade Cadet"],
+		["HEY!!! at least tell a good story!!! x.x", "Lolbit"],
+		["IT IS A GOOD STORY. ANY ALTERATIONS WOULD DISTRACT FROM ITS MESSAGE.", "Upgrade Cadet"],
+		["fine keep goin...", "Lolbit"]],
+	"withered_bonnie": "pequeña",
+	"bb_quiz_answer": "2 sell guds",
+	"helpy": [["well actually-", "Lolbit"]],
+	"psy_friend_fredbear_house": [["the boss wanted me to salvage animatronics in...some guys house? o.O", "Lolbit"]],
+	"dreadbear": [["YOU! ORANGE PURPLE FOX!", "Dreadbear"]]
+}
