@@ -1,0 +1,44 @@
+CREDITS
+=======
+
+**Original Mod:** Humanized Lolbit Night Guard!! (FB3+4LD)
+
+**Original Creator:** orbitingstarzz
+
+**Original Mod Page:**
+https://gamebanana.com/mods/716367
+
+**Creator's GameBanana Profile:**
+https://gamebanana.com/members/5557515
+
+**Original Mod License:**
+Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)
+
+https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+---
+
+**About This Repository**
+
+This repository contains overpowered settings for the original LOLBIT (Humanized, 4LD) guard mod for Five Nights at Frickbear's 3.
+
+The original mod is included as-is, without modifications. All credit for the original mod and its assets goes to its creator, orbitingstarzz.
+
+This project is not affiliated with or endorsed by the original creator.
+
+Please visit the original mod page to support the creator and check out their work.
+
+---
+
+**License & Permissions**
+
+The original mod remains under its original CC BY-NC-ND 4.0 license. Its license and ownership are not changed by this repository.
+
+Please respect the original creator's terms when sharing or using the mod.
+
+For more information, read the license:
+https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+---
+
+Thank you to orbitingstarzz for creating the original mod!
